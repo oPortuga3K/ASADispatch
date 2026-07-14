@@ -1,0 +1,28 @@
+{
+    "name": "ASADispatch",
+    "alias": "asadispatch",
+    "description": "Professional Dispatch & Loadsheet Module for phpVMS 7",
+    "keywords": [
+        "dispatch",
+        "loadsheet",
+        "simbrief"
+    ],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\ASADispatch\\Providers\\ASADispatchServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": [],
+    "links": {
+        "admin": [
+            {
+                "title": "PaxStudio Settings",
+                "url": "/admin/paxstudio",
+                "icon": "pe-7s-tools"
+            }
+        ]
+    }
+}
+
